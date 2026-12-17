@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estilo Arena · Modelo de site Ofir IA (exemplo: academia)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../ofir-ia-icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#202020;--bg2:#171717;--ink:#FFFFFF;--soft:#D1D5DB;--acc:#DC2626;--acc2:#FACC15;--dark:#000000;--bink:#fff;--r:0px;--fd:'Anton',Impact,sans-serif;--fb:'Oswald',sans-serif;--fm:'Oswald',sans-serif;--up:uppercase;--tr:.01em}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip}
+a{color:inherit}h1,h2,h3{font-family:var(--fd);text-transform:var(--up);letter-spacing:var(--tr);line-height:1.02;margin:0;font-weight:inherit}
+h1,h2{font-weight:700}.L-editorial h1,.fx-grain h1{font-weight:400}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+.demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:8px 14px;position:relative;z-index:5}.demo b{font-weight:700}.demo a{color:inherit;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--fd);font-size:22px;text-decoration:none;text-transform:var(--up);letter-spacing:var(--tr)}.brand .ic{width:28px;height:28px;color:var(--acc)}
+.nav nav{display:flex;gap:26px;font-size:14px;font-family:var(--fm);text-transform:uppercase;letter-spacing:.12em}.nav nav a{text-decoration:none;opacity:.8}.nav nav a:hover{opacity:1;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--bink);text-decoration:none;font-weight:600;padding:15px 24px;border-radius:var(--r);border:0;transition:transform .2s,box-shadow .2s,filter .2s;font-family:var(--fb)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn svg{width:20px;height:20px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent)}
+.r-pill .btn{border-radius:999px}
+.hero{position:relative;overflow:hidden;padding:80px 0 72px}
+.tag{display:inline-block;font-family:var(--fm);font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
+.hero h1{font-size:clamp(42px,6.2vw,84px);margin-bottom:22px}.hero h1 span{display:block}
+.l2.it{font-style:italic;color:var(--acc)}.l2.ac{color:var(--acc)}.l2.wh{color:#fff}.l2.lt{font-weight:300;opacity:.85}.l2.sf{color:var(--soft)}.l2.lm{color:var(--acc2)}
+.l2.ol{color:transparent;-webkit-text-stroke:1px var(--acc)}
+.l2.mt{background:linear-gradient(180deg,#fff 0%,#FFD54F 45%,#5C3A0B 52%,#FF6D00 70%,#FFAB00 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.l2.gr{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.l2.mk{font-family:'Permanent Marker',cursive;color:var(--acc2);text-transform:none;transform:rotate(-2deg)}
+.hero p.lead{font-size:18.5px;color:var(--soft);max-width:54ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:var(--soft)}.chips li{display:flex;align-items:center;gap:8px}
+.ck{width:18px;height:18px;color:var(--acc);flex:none}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.L-center .hg{grid-template-columns:1fr;text-align:center;justify-items:center}.L-center .hero p.lead{margin-inline:auto}.L-center .cta,.L-center .chips{justify-content:center}
+.L-center .art{width:min(100%,920px);aspect-ratio:16/7;margin-top:12px}
+.L-editorial .hg{grid-template-columns:1fr}.L-editorial .hero h1{font-size:clamp(56px,10vw,156px);line-height:.9}
+.L-editorial .ed{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}.L-editorial .art{aspect-ratio:16/8}
+.art{position:relative;aspect-ratio:1;border-radius:calc(var(--r)*1.6);background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;overflow:hidden}
+.art .big{width:34%;height:34%;color:#fff;stroke-width:1;position:relative;z-index:2;opacity:.95}
+.dark .art{background:radial-gradient(ellipse at 30% 20%,color-mix(in srgb,var(--acc) 55%,transparent),transparent 60%),radial-gradient(ellipse at 80% 90%,color-mix(in srgb,var(--acc2) 45%,transparent),transparent 55%),var(--bg2);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.dark .art .big{color:var(--acc)}
+.float{position:absolute;z-index:3;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:calc(var(--r)*.7);padding:10px 14px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.float svg{width:18px;height:18px;color:var(--acc)}.f1{top:9%;left:7%}.f2{bottom:14%;right:7%}
+.ph-note{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-size:12px;opacity:.75;z-index:3;font-family:var(--fm)}
+section{padding:84px 0;position:relative}.alt{background:var(--bg2)}
+.head{max-width:680px;margin-bottom:42px}.head .k{font-family:var(--fm);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);display:block;margin-bottom:12px}
+.head h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:12px}.head p{color:var(--soft);margin:0;font-size:17px}
+.L-editorial .head{border-bottom:2px solid var(--ink);padding-bottom:18px;max-width:none;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{position:relative;padding:28px 22px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,border-color .25s,box-shadow .25s;border-radius:var(--r)}
+.card .ic{width:38px;height:38px;color:var(--acc);margin-bottom:4px}.card h3{font-size:22px}.card p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.card a{font-weight:600;color:var(--acc);text-decoration:none;font-size:14.5px}
+.C-soft .card{background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}.C-soft .card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.C-line .card{border:0;border-top:2px solid var(--ink);border-radius:0;padding-inline:0}.C-line .cards{gap:28px}
+.C-flat .card{background:var(--acc2);color:#000;border-radius:0}.C-flat .card:nth-child(2){background:#8E9487}.C-flat .card:nth-child(3){background:#000;color:#fff}.C-flat .card:nth-child(4){background:#fff}
+.C-flat .card p{color:inherit;opacity:.8}.C-flat .card .ic,.C-flat .card a{color:inherit}
+.C-rail .card{background:linear-gradient(180deg,color-mix(in srgb,var(--bg2) 92%,transparent),var(--bg));border:1px solid color-mix(in srgb,var(--acc) 25%,transparent);border-left:5px solid var(--acc);border-radius:0}
+.C-rail .card:hover{box-shadow:0 0 30px color-mix(in srgb,var(--acc) 30%,transparent)}
+.C-frame .card{border:1px solid color-mix(in srgb,var(--acc) 40%,transparent);border-radius:0;background:linear-gradient(180deg,var(--bg2),var(--bg))}.C-frame .card:hover{border-color:var(--acc)}
+.C-glass .card{background:color-mix(in srgb,var(--ink) 6%,transparent);backdrop-filter:blur(14px);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.C-glass .card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--acc) 60%,transparent)}
+.C-glow .card{background:#0A0B0E;border:1px solid rgba(255,255,255,.1)}.C-glow .card:hover{border-color:rgba(16,185,129,.5);box-shadow:0 0 40px rgba(16,185,129,.18)}
+.C-hard .card{background:#fff;color:#000;border:3px solid #000;box-shadow:8px 8px 0 var(--acc);border-radius:0}.C-hard .card p{color:#333}.C-hard .card:hover{transform:translate(-3px,-3px) rotate(-1deg);box-shadow:11px 11px 0 var(--acc)}
+.C-hard .btn{box-shadow:5px 5px 0 #000;border:2px solid #000}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.dl{list-style:none;padding:0;margin:0;display:grid;gap:22px}.dl li{display:flex;gap:14px}.dl .ck{width:26px;height:26px;margin-top:2px}.dl b{display:block;font-size:18px}.dl span{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{border-top:2px solid var(--acc);padding-top:18px}.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--fd);font-size:44px;color:var(--acc);display:block;line-height:1;margin-bottom:10px}
+.step h3{font-size:21px;margin-bottom:6px}.step p{margin:0;color:var(--soft)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gi{margin:0;position:relative;aspect-ratio:4/3;border-radius:var(--r);display:grid;place-items:center;overflow:hidden;background:linear-gradient(140deg,var(--acc),var(--acc2))}
+.gi:nth-child(3n+2){background:linear-gradient(140deg,var(--bg2),var(--acc))}.gi:nth-child(3n){background:linear-gradient(140deg,var(--dark),var(--acc2))}
+.gic{width:28%;height:28%;color:rgba(255,255,255,.9);stroke-width:1.1}
+.gi figcaption{position:absolute;left:12px;bottom:10px;font-size:11.5px;color:#fff;background:rgba(0,0,0,.35);padding:3px 9px;border-radius:99px;font-family:var(--fm)}
+.rev{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:var(--r);padding:30px}
+.rev .st{display:flex;gap:4px;color:#F5B301}.rev .st svg{width:22px;height:22px;fill:currentColor}.rev h3{font-size:26px;margin:8px 0 4px}.rev p{margin:0;color:var(--soft)}
+.faq{display:grid;gap:12px;max-width:840px}
+details{border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:var(--r);padding:18px 22px;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";color:var(--acc);font-size:22px;line-height:1}details[open] summary::after{content:"–"}details p{margin:10px 0 0;color:var(--soft)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px}.info{display:grid;gap:18px;align-content:start}.info div{display:flex;gap:14px}.info .ic{width:26px;height:26px;color:var(--acc);flex:none}.info b{display:block}.info span{color:var(--soft)}
+.map{border-radius:var(--r);min-height:260px;background:repeating-linear-gradient(0deg,transparent 0 38px,color-mix(in srgb,var(--ink) 8%,transparent) 38px 40px),repeating-linear-gradient(90deg,transparent 0 38px,color-mix(in srgb,var(--ink) 8%,transparent) 38px 40px),var(--bg2);display:grid;place-items:center;color:var(--soft);font-size:14px;text-align:center;padding:20px}.map .ic{width:44px;height:44px;color:var(--acc);display:block;margin:0 auto 8px}
+.final{position:relative;overflow:hidden;background:var(--acc);color:var(--bink);text-align:center;border-radius:calc(var(--r)*1.4);padding:64px 24px}
+.dark .final{background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--acc) 40%,transparent),transparent 65%),var(--bg2);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.final h2{font-size:clamp(32px,4.6vw,58px);margin-bottom:14px;position:relative}.final p{opacity:.85;margin:0 auto 26px;max-width:48ch;position:relative}
+.light .final .btn{background:var(--bink);color:var(--acc)}.final .btn{position:relative}
+footer{padding:40px 0 100px;font-size:14px;color:var(--soft);text-align:center}footer a{color:var(--acc)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.3)}.fab svg{width:30px;height:30px}
+
+.fx-grain body::before,body.fx-grain::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+body.dark.fx-grain::before{mix-blend-mode:screen;opacity:.06}
+body.fx-dots{background-image:radial-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1.5px);background-size:28px 28px}
+body.fx-grid .hero{background-image:linear-gradient(color-mix(in srgb,var(--ink) 6%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--ink) 6%,transparent) 1px,transparent 1px);background-size:48px 48px}
+body.fx-vignette .hero{box-shadow:inset 0 0 220px rgba(0,0,0,.7)}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;pointer-events:none;z-index:0}
+body.fx-scan .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 4px);pointer-events:none}
+body.fx-halftone .art::after,body.fx-halftone .final::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.35) 1.3px,transparent 1.6px);background-size:9px 9px;pointer-events:none}
+body.fx-skew .band-skew{transform:skewY(-2deg)}body.fx-skew .band-skew>*{transform:skewY(2deg)}
+body.fx-skew h1,body.fx-skew h2{transform:skewX(-6deg)}
+body.fx-tilt .art{transform:rotate(-2.5deg)}body.fx-tilt .gi:nth-child(odd){transform:rotate(1.2deg)}body.fx-tilt .gi:nth-child(even){transform:rotate(-1.2deg)}
+body.fx-brackets .art::before{content:"";position:absolute;inset:14px;border:1px solid rgba(232,178,90,.55);pointer-events:none;z-index:3;-webkit-mask:linear-gradient(#000 0 0) top left/22px 22px no-repeat,linear-gradient(#000 0 0) top right/22px 22px no-repeat,linear-gradient(#000 0 0) bottom left/22px 22px no-repeat,linear-gradient(#000 0 0) bottom right/22px 22px no-repeat;mask:linear-gradient(#000 0 0) top left/22px 22px no-repeat,linear-gradient(#000 0 0) top right/22px 22px no-repeat,linear-gradient(#000 0 0) bottom left/22px 22px no-repeat,linear-gradient(#000 0 0) bottom right/22px 22px no-repeat}
+body.fx-corners .wrap.hg{position:relative}
+body.fx-stars .hero{background-image:radial-gradient(1px 1px at 20% 30%,#fff8,transparent),radial-gradient(1px 1px at 70% 20%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 80%,#fff7,transparent),radial-gradient(1px 1px at 85% 65%,#fff5,transparent),radial-gradient(1px 1px at 10% 75%,#fff6,transparent),radial-gradient(1px 1px at 55% 50%,#fff4,transparent)}
+.mq{overflow:hidden;white-space:nowrap;border-block:2px solid var(--ink);background:var(--acc);color:var(--bink)}
+.mq div{display:inline-block;padding:14px 0;animation:mq 30s linear infinite;font-family:var(--fd);text-transform:uppercase;font-size:22px;letter-spacing:.04em}
+.mq span{margin:0 28px}@keyframes mq{to{transform:translateX(-50%)}}
+
+
+.srows{border-top:2px solid var(--ink)}.srow{display:grid;grid-template-columns:90px 1fr 1.2fr auto;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);text-decoration:none;transition:padding .3s,background .3s}
+.srow:hover{padding-left:14px;background:color-mix(in srgb,var(--acc) 8%,transparent)}.srow .n{font-family:var(--fd);font-size:44px;color:var(--acc);line-height:1}.srow h3{font-size:clamp(26px,3vw,40px)}.srow p{margin:0;color:var(--soft)}.srow .go{color:var(--acc);font-weight:600;white-space:nowrap}
+.sbento{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}.sbento .card{min-height:200px}.sbento .card:first-child{grid-row:1/3;justify-content:flex-end;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 30%,var(--bg2)),var(--bg2))}
+.sbento .card:first-child h3{font-size:34px}.sbento .card:nth-child(4){grid-column:2/4}
+@media(max-width:800px){.srow{grid-template-columns:60px 1fr}.srow p,.srow .go{grid-column:2}.sbento{grid-template-columns:1fr}.sbento .card:first-child,.sbento .card:nth-child(4){grid-row:auto;grid-column:auto}}
+
+.ar{overflow:hidden}.slash{position:absolute;inset:-20% -10% auto 40%;height:140%;background:var(--acc);transform:skewX(-14deg);opacity:.9}
+.arg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.ar h1{text-shadow:4px 4px 0 #000;font-size:clamp(52px,7.4vw,116px)!important}
+.poster{position:relative;transform:rotate(3deg)}.pin{aspect-ratio:3/4;background:radial-gradient(rgba(0,0,0,.4) 1.4px,transparent 1.8px) 0 0/10px 10px,linear-gradient(160deg,#111,#3a3a3a);border:6px solid #fff;box-shadow:12px 12px 0 #000;display:grid;place-items:center;align-content:center;gap:8px;color:#fff;position:relative}
+.pin .big{width:34%;height:34%;color:var(--acc2);stroke-width:1.6}.pin b{font-family:var(--fd);text-transform:uppercase;font-size:56px;line-height:.9;text-align:center;transform:skewX(-8deg)}
+.burst{position:absolute;right:-24px;top:-24px;width:120px;height:120px;background:var(--acc2);color:#000;display:grid;place-items:center;text-align:center;font-family:var(--fd);text-transform:uppercase;font-size:22px;line-height:1;clip-path:polygon(50% 0,61% 18%,82% 9%,79% 31%,100% 38%,84% 54%,96% 74%,74% 76%,67% 98%,50% 84%,33% 98%,26% 76%,4% 74%,16% 54%,0 38%,21% 31%,18% 9%,39% 18%);transform:rotate(-10deg)}
+.phn{position:absolute;bottom:12px;font-size:11px;opacity:.7}
+@media(max-width:900px){.arg{grid-template-columns:1fr}.slash{inset:auto -10% -30% -10%;height:50%}}
+
+.hx{position:relative;overflow:hidden}.hx>.wrap{position:relative;z-index:2}
+canvas.bgfx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.g-anim::after{content:"";position:fixed;inset:-50%;z-index:99;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .9s steps(6) infinite}
+.light.g-anim::after{mix-blend-mode:multiply;opacity:.12}.dark.g-anim::after{mix-blend-mode:screen;opacity:.07}
+@keyframes gr{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}100%{transform:translate(0,0)}}
+.cglow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:3;background:radial-gradient(circle,var(--glowc) 0%,transparent 62%);mix-blend-mode:screen;opacity:0;transition:opacity .4s}
+.light .cglow{mix-blend-mode:multiply}
+.lamp{position:relative;overflow:hidden}.lamp::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--acc) 22%,transparent),transparent 60%)}.lamp:hover::before{opacity:1}
+.rvl{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1),filter 1s}.rvl.on{opacity:1;transform:none;filter:none}
+.hx h1 span{display:block;animation:rise 1.1s cubic-bezier(.16,1,.3,1) both}.hx h1 span:nth-child(2){animation-delay:.12s}
+@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.cyc{animation:cyc 14s ease-in-out infinite}@keyframes cyc{0%,100%{background-color:#F4793A}33%{background-color:#C5939D}66%{background-color:#8498AC}}
+.scrib path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.6s .6s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.mag{transition:transform .25s cubic-bezier(.16,1,.3,1)}
+@media(prefers-reduced-motion:reduce){.g-anim::after,.cyc,.hx h1 span{animation:none}.rvl{opacity:1;transform:none;filter:none}canvas.bgfx{display:none}}
+
+.hx{padding:110px 0 90px}.hx .lead{font-size:18.5px;color:var(--soft);max-width:54ch;margin:0 0 30px}
+@media(max-width:900px){.hg,.dg,.contact,.L-editorial .ed{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.nav nav{display:none}.L-split .art{max-width:440px;margin:0 auto;width:100%}.L-center .art,.L-editorial .art{aspect-ratio:4/3}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding-top:48px}.hb span{display:none}.hb{padding:12px}.brand{font-size:18px}.f1,.f2{display:none}}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}}
+</style>
+</head>
+<body class="L-split C-hard dark fx-halftone fx-skew s-arena">
+<div class="demo">Estilo <b>Arena</b> · exemplo para academia · <b>serve para qualquer segmento</b> · nome, textos e fotos ilustrativos · <a href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Quero um site assim</a></div>
+<header><div class="wrap nav">
+ <a class="brand" href="#"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"/></svg>Arena Fit</a>
+ <nav><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></nav>
+ <a class="btn hb" href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" aria-label="Agendar aula grátis"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg><span>Agendar aula grátis</span></a>
+</div></header>
+
+<section class="hero hx ar"><div class="slash"></div><div class="wrap arg">
+<div><span class="tag">Musculação, funcional e lutas</span><h1><span>Treine com</span><span class="l2 mk">quem te puxa pra cima</span></h1><p class="lead">Musculação, funcional e lutas com professores no salão e horários do amanhecer à noite.</p><div class="cta"><a class="btn" href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg>Agendar aula grátis</a><a class="btn ghost" href="#servicos">Ver serviços</a></div></div>
+<div class="poster"><div class="pin"><svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"/></svg><b>Arena<br>Fit</b><span class="phn">foto real aqui</span></div><span class="burst">Aula<br>grátis</span></div>
+</div></section>
+
+<section id="servicos" class="alt"><div class="wrap">
+ <div class="head"><div><span class="k">O que fazemos</span><h2>Serviços</h2></div><p>Escolha o que você precisa e fale com a gente pelo WhatsApp.</p></div>
+ <div class="cards"><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"/></svg><h3>Musculação</h3><p>Equipamentos e acompanhamento.</p><a href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Agendar aula grátis →</a></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Funcional</h3><p>Aulas em grupo cheias de energia.</p><a href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Agendar aula grátis →</a></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-5-4-6-4-11-3 2-5 5-5 8-1-1-2-2-2-4-2 2-3 4-3 7 0 4 3 7 7 7z"/></svg><h3>Lutas</h3><p>Muay thai e jiu-jítsu.</p><a href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Agendar aula grátis →</a></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Horário estendido</h3><p>Da manhã à noite.</p><a href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Agendar aula grátis →</a></article></div>
+</div></section>
+
+<section id="diferenciais"><div class="wrap dg">
+ <div class="head" style="margin:0;border:0"><div><span class="k">Diferenciais</span><h2>Por que escolher a Arena Fit</h2></div></div>
+ <ul class="dl"><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg><div><b>Professor no salão</b><span>Ajuda em todo o treino.</span></div></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg><div><b>Aulas em grupo</b><span>Motivação que não deixa parar.</span></div></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg><div><b>Sem fidelidade forçada</b><span>Planos claros.</span></div></li></ul>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <div class="head"><div><span class="k">Simples assim</span><h2>Como funciona</h2></div></div>
+ <div class="steps"><div class="step"><h3>Chame no WhatsApp</h3><p>Conte o que você precisa em uma mensagem.</p></div><div class="step"><h3>Combine o horário</h3><p>Escolha o dia e a hora que ficam melhor.</p></div><div class="step"><h3>Seja bem atendido</h3><p>Deixe o resto com a gente.</p></div></div>
+</div></section>
+
+<section id="galeria"><div class="wrap">
+ <div class="head"><div><span class="k">Galeria</span><h2>Nosso trabalho</h2></div><p>Aqui entram as fotos reais do seu negócio.</p></div>
+ <div class="gal"><figure class="gi"><svg class="gic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"/></svg><figcaption>Foto real aqui</figcaption></figure><figure class="gi"><svg class="gic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><figcaption>Foto real aqui</figcaption></figure><figure class="gi"><svg class="gic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-5-4-6-4-11-3 2-5 5-5 8-1-1-2-2-2-4-2 2-3 4-3 7 0 4 3 7 7 7z"/></svg><figcaption>Foto real aqui</figcaption></figure><figure class="gi"><svg class="gic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><figcaption>Foto real aqui</figcaption></figure><figure class="gi"><svg class="gic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"/></svg><figcaption>Foto real aqui</figcaption></figure><figure class="gi"><svg class="gic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><figcaption>Foto real aqui</figcaption></figure></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <div class="rev"><div><div class="st"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><h3>O que dizem os clientes</h3><p>As avaliações reais ficam no nosso perfil do Google.</p></div><a class="btn" href="#" onclick="return false">Ver avaliações no Google</a></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head"><div><span class="k">Dúvidas</span><h2>Perguntas frequentes</h2></div></div>
+ <div class="faq"><details><summary>Tem aula experimental?</summary><p>Sim, agende pelo WhatsApp.</p></details><details><summary>Quais os planos?</summary><p>Mensal, trimestral e anual.</p></details><details><summary>Precisa de exame?</summary><p>Consulte na matrícula.</p></details></div>
+</div></section>
+
+<section id="contato" class="alt"><div class="wrap contact">
+ <div><div class="head" style="border:0"><div><span class="k">Contato</span><h2>Fale com a gente</h2></div></div>
+ <div class="info"><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><p style="margin:0"><b>WhatsApp</b><span>(00) 00000-0000</span></p></div><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><p style="margin:0"><b>Endereço</b><span>Rua Exemplo, 123 · Bairro · Cidade</span></p></div><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p style="margin:0"><b>Horário</b><span>Seg a sex · 5h às 23h · Sáb · 8h às 14h</span></p></div></div></div>
+ <div class="map"><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Mapa do Google com a sua localização</div></div>
+</div></section>
+
+<section><div class="wrap"><div class="final"><h2>Agendar aula grátis agora</h2><p>Resposta rápida pelo WhatsApp. É só chamar.</p><a class="btn" href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg>Agendar aula grátis pelo WhatsApp</a></div></div></section>
+
+<footer><div class="wrap">© Arena Fit · Estilo Arena · Site criado por <a href="../index.html">Ofir IA</a> · <a href="../index.html#estilos">Ver outros estilos</a></div></footer>
+<a class="fab" href="https://wa.me/5511961054743?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Arena%20da%20Ofir%20IA%20%28exemplo%3A%20academia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg></a>
+<script>window.FXC={"canvas": "sparks", "c1": "#DC2626", "c2": "#FACC15", "cursor": "", "par": ".poster", "grain": 1};</script><script>
+(()=>{
+const C=window.FXC||{},rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches,mini=/mini/.test(location.search);
+const B=document.body;if(C.grain)B.classList.add('g-anim');
+const hero=document.querySelector('.hx');if(C.cycle&&hero)hero.classList.add('cyc');
+let mx=innerWidth/2,my=innerHeight/3,tx=0,ty=0;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
+/* brilho do cursor */
+if(C.cursor&&fine&&!rm&&!mini){const g=document.createElement('div');g.className='cglow';g.style.setProperty('--glowc',C.cursor==='soft'?'color-mix(in srgb,var(--acc) 22%,transparent)':'color-mix(in srgb,var(--acc) 30%,transparent)');B.appendChild(g);
+ let gx=mx,gy=my;addEventListener('pointermove',()=>g.style.opacity=1,{once:true});
+ (function L(){gx+=(mx-gx)*.12;gy+=(my-gy)*.12;g.style.transform=`translate(${gx}px,${gy}px)`;requestAnimationFrame(L)})();}
+/* lanterna nos cartões */
+document.querySelectorAll(C.lamp?'.card,.plan,.lc,.srow,details':'.none').forEach(el=>{el.classList.add('lamp');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+/* parallax */
+const P=C.par?document.querySelector(C.par):null;
+if(P&&fine&&!rm){P.classList.add('mag');(function L(){const dx=(mx/innerWidth-.5),dy=(my/innerHeight-.5);tx+=(dx-tx)*.08;ty+=(dy-ty)*.08;P.style.transform=`translate(${tx*-18}px,${ty*-14}px) rotateX(${ty*4}deg) rotateY(${tx*-5}deg)`;requestAnimationFrame(L)})();P.parentElement.style.perspective='1200px'}
+/* inclinação nas fotos */
+if(C.tilt&&fine)document.querySelectorAll(C.tilt).forEach(el=>{const r0=getComputedStyle(el).transform;el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=r0.replace('none','')+` perspective(600px) rotateY(${x*14}deg) rotateX(${-y*14}deg) scale(1.04)`});el.addEventListener('pointerleave',()=>el.style.transform='')});
+/* botões magnéticos */
+if(fine&&!rm)document.querySelectorAll('.hx .btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+/* revelar ao rolar */
+if(!rm){const els=document.querySelectorAll('section:not(.hx) .head,section:not(.hx) .card,section:not(.hx) .srow,.step,.gi,.dl li,details,.rev,.final,.map,.info');els.forEach((e,i)=>{e.classList.add('rvl');e.style.transitionDelay=((i%4)*.08)+'s'});
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}
+/* fundo animado */
+if(!C.canvas||!hero||rm)return;
+const cv=document.createElement('canvas');cv.className='bgfx';hero.prepend(cv);const x=cv.getContext('2d');
+let W,H,dpr=Math.min(devicePixelRatio||1,1.5),run=true,t=0;const N=mini?.4:1;
+const rs=()=>{W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};rs();addEventListener('resize',rs);
+new IntersectionObserver(e=>run=e[0].isIntersecting).observe(hero);
+const R=(a,b)=>a+Math.random()*(b-a),c1=C.c1,c2=C.c2;
+const rel=()=>{const r=hero.getBoundingClientRect();return[mx-r.left,my-r.top]};
+let ps=[];const mk=(n,f)=>{ps=Array.from({length:Math.round(n*N)},f)};
+const M=C.canvas;
+if(M==='dust'||M==='embers'||M==='sparks')mk(M==='dust'?140:110,()=>({x:R(0,W),y:R(0,H),r:R(.4,M==='dust'?1.8:2.4),vx:R(-.15,.15),vy:M==='dust'?R(-.25,.05):R(-1.2,-.3),a:R(.2,.9),c:Math.random()<.7?c1:c2}));
+if(M==='bubbles')mk(26,()=>({x:R(0,W),y:R(0,H),r:R(30,120),vy:R(-.35,-.1),vx:R(-.1,.1),a:R(.06,.16),c:Math.random()<.5?c1:c2}));
+if(M==='confetti')mk(60,()=>({x:R(0,W),y:R(0,H),s:R(6,16),vy:R(.4,1.2),rot:R(0,6),vr:R(-.03,.03),k:Math.floor(R(0,3)),c:Math.random()<.5?c1:c2}));
+if(M==='stars')mk(220,()=>({x:R(0,W),y:R(0,H),r:R(.3,1.5),p:R(0,6),s:R(.01,.04)}));
+if(M==='cloud')mk(260,()=>({x:R(0,W),y:R(H*.2,H),r:R(.6,2.2),p:R(0,6),s:R(.002,.008),a:R(.2,.8),c:Math.random()<.75?c1:c2}));
+if(M==='sphere')mk(900,()=>{const u=R(-1,1),th=R(0,Math.PI*2);return{u,th,c:Math.random()<.5?c1:c2}});
+if(M==='orbs')mk(4,(_,i)=>({x:R(0,W),y:R(0,H),r:R(200,340),vx:R(-.4,.4),vy:R(-.3,.3),c:i%2?c2:c1}));
+if(M==='flow')mk(90,()=>({p:R(0,1),l:Math.floor(R(0,4)),s:R(.0008,.0025),c:Math.random()<.6?c1:c2}));
+const dots=[];if(M==='dots'){for(let i=0;i<W;i+=26)for(let j=0;j<H;j+=26)dots.push([i,j])}
+function frame(){requestAnimationFrame(frame);if(!run||document.hidden)return;t++;x.clearRect(0,0,W,H);const [cx,cy]=rel();
+ if(M==='dust'||M==='embers'||M==='sparks'){for(const p of ps){const dx=p.x-cx,dy=p.y-cy,d=Math.hypot(dx,dy);if(d<140){p.x+=dx/d*1.2;p.y+=dy/d*1.2}
+  p.x+=p.vx+Math.sin((t+p.y)*.01)*.2;p.y+=p.vy;if(p.y<-10){p.y=H+10;p.x=R(0,W)}if(p.y>H+10)p.y=-10;if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10;
+  x.globalAlpha=p.a*(M==='dust'?(.6+.4*Math.sin(t*.03+p.x)):1);x.fillStyle=p.c;x.shadowBlur=M==='dust'?6:12;x.shadowColor=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}x.shadowBlur=0}
+ if(M==='bubbles'){for(const p of ps){p.y+=p.vy;p.x+=p.vx+Math.sin((t+p.r)*.006)*.3;if(p.y<-p.r){p.y=H+p.r;p.x=R(0,W)}const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,p.c);g.addColorStop(1,'transparent');x.globalAlpha=p.a;x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}
+ if(M==='confetti'){for(const p of ps){p.y+=p.vy;p.rot+=p.vr;p.x+=Math.sin((t+p.s*40)*.01)*.5;if(p.y>H+20){p.y=-20;p.x=R(0,W)}x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.globalAlpha=.5;x.fillStyle=p.c;x.strokeStyle=p.c;x.lineWidth=2.5;
+  if(p.k===0)x.fillRect(-p.s/2,-p.s/6,p.s,p.s/3);else if(p.k===1){x.beginPath();x.arc(0,0,p.s/3,0,7);x.fill()}else{x.beginPath();x.moveTo(-p.s/2,0);x.quadraticCurveTo(0,-p.s/2,p.s/2,0);x.stroke()}x.restore()}}
+ if(M==='stars'){for(const p of ps){const a=.25+.75*Math.abs(Math.sin(p.p+t*p.s));const px=p.x+(cx-W/2)*-.02*p.r,py=p.y+(cy-H/2)*-.02*p.r;x.globalAlpha=a;x.fillStyle=p.r>1.2?c2:c1;x.beginPath();x.arc(px,py,p.r,0,7);x.fill()}}
+ if(M==='cloud'){for(const p of ps){p.p+=p.s;const px=p.x+Math.sin(p.p*3)*30+(cx-W/2)*.03,py=p.y+Math.cos(p.p*2)*20;x.globalAlpha=p.a*(.5+.5*Math.sin(p.p*5));x.fillStyle=p.c;x.beginPath();x.arc(px,py,p.r,0,7);x.fill()}}
+ if(M==='sphere'){const R0=Math.min(W,H)*.34,ox=W/2,oy=H*.62,ry=t*.004+(cx/W-.5)*1.2,rx=(cy/H-.5)*.6;for(const p of ps){const s=Math.sqrt(1-p.u*p.u);let X=s*Math.cos(p.th+ry),Y=p.u,Z=s*Math.sin(p.th+ry);const Y2=Y*Math.cos(rx)-Z*Math.sin(rx),Z2=Y*Math.sin(rx)+Z*Math.cos(rx);const k=1/(1.8-Z2*.6);
+  x.globalAlpha=.25+.6*(Z2+1)/2;x.fillStyle=p.c;x.fillRect(ox+X*R0*k,oy+Y2*R0*k,1.6*k,1.6*k)}}
+ if(M==='orbs'){for(const p of ps){p.x+=p.vx+(cx-p.x)*.0006;p.y+=p.vy+(cy-p.y)*.0006;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,p.c);g.addColorStop(1,'transparent');x.globalAlpha=.22;x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}
+ if(M==='flow'){const curve=(l,u)=>{const y0=H*(.55+l*.08);return[u*W, y0+Math.sin(u*6+l+t*.004)*H*.12+Math.sin(u*13+t*.007)*12]};x.lineWidth=1;
+  for(let l=0;l<4;l++){x.beginPath();for(let u=0;u<=1.001;u+=.01){const[a,b]=curve(l,u);u?x.lineTo(a,b):x.moveTo(a,b)}x.globalAlpha=.18;x.strokeStyle=l%2?c2:c1;x.stroke()}
+  for(const p of ps){p.p+=p.s;if(p.p>1)p.p=0;const[a,b]=curve(p.l,p.p);x.globalAlpha=.9;x.fillStyle=p.c;x.shadowBlur=10;x.shadowColor=p.c;x.beginPath();x.arc(a,b,1.6,0,7);x.fill()}x.shadowBlur=0}
+ if(M==='dots'){for(const[i,j]of dots){const d=Math.hypot(i-cx,j-cy),k=Math.max(0,1-d/180);x.globalAlpha=.12+k*.7;x.fillStyle=k>.2?c1:c2;x.beginPath();x.arc(i,j-k*6,1.3+k*2.4,0,7);x.fill()}}
+ if(M==='wave'){const n=5;for(let w=0;w<n;w++){x.beginPath();for(let i=0;i<=W;i+=6){const amp=(H*.08)*(1+Math.sin(t*.01+w))*(.6+.4*Math.sin(i*.004+t*.003));const y=H*.78+Math.sin(i*.012+t*.03+w*.9)*amp+Math.sin(i*.031-t*.02)*amp*.3;i?x.lineTo(i,y):x.moveTo(i,y)}
+  x.globalAlpha=.12+.08*w;x.strokeStyle=w%2?c2:c1;x.lineWidth=1.2;x.shadowBlur=8;x.shadowColor=w%2?c2:c1;x.stroke()}x.shadowBlur=0;
+  for(let i=0;i<W;i+=32)for(let j=0;j<H;j+=32){x.globalAlpha=.06;x.fillStyle='#fff';x.fillRect(i,j,1,1)}}
+ x.globalAlpha=1}
+frame();
+})();
+</script>
+</body></html>
