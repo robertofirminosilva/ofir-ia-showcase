@@ -4,9 +4,9 @@
 Ofir IA was a small web studio I ran in Brazil in 2026, selling websites with SEO and Google Business Profile setup to local businesses that had good Google reviews but no website.
 
 ## What I built
-A one-page sales showcase that worked as the studio's storefront and sales funnel:
+A sales showcase that worked as the studio's storefront and sales funnel:
 
-**15 website styles** (Studio, Clinic, Street, Pop, Noir, Aura, Ledger and more), each with a live demo for a different kind of business.
+**25 demo pages** (Studio, Clinic, Street, Pop, Noir, Aura, Ledger, Volt and more), each one a live website style for a different kind of business. Files: index.html is the showcase, comecar.html is the start page, and each style has its own .html file.
 
 **Pricing section** with a package ladder: Google profile, website, website with SEO, and monthly maintenance.
 
@@ -16,6 +16,8 @@ A one-page sales showcase that worked as the studio's storefront and sales funne
 
 ## Results and lessons
 The first delivered project was the Belmiro Planejados website (see the belmiro-planejados-site repository). Lessons that I now apply to AI automation work: sell outcomes instead of software, keep onboarding simple, and automate follow-ups.
+
+Previews made for real prospects are not included, to protect their data.
 
 ## Stack
 HTML · CSS · JavaScript · AI-assisted development · WhatsApp click-to-chat · Netlify (now archived)
